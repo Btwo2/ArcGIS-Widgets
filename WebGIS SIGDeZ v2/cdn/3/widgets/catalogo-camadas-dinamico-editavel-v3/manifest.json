@@ -1,0 +1,23 @@
+{
+  "name": "catalogo-camadas-dinamico-editavel-v3",
+  "label": "Árvore de Camadas v3",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "author": "btwo2",
+  "description": "Árvore hierárquica para adicionar e remover camadas do mapa + consultar tabela + download",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": "jimu-arcgis",
+  "publishMessages": [
+    "DATA_SOURCES_CHANGE"
+  ],
+  "properties": {
+    "hasSettingPage": true,
+    "hasConfig": true
+  },
+  "defaultSize": {
+    "width": 350,
+    "height": 500
+  }
+}
