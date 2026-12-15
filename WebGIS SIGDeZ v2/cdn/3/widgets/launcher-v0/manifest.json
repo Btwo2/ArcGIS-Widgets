@@ -1,0 +1,23 @@
+{
+  "name": "launcher-v0",
+  "label": "Launcher",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "author": "btwo2",
+  "description": "Painel flutuante arrastável com camadas ativas, controle de visibilidade, download e remoção",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": "jimu-arcgis",
+  "publishMessages": [
+    "DATA_SOURCES_CHANGE"
+  ],
+  "properties": {
+    "hasSettingPage": true,
+    "hasConfig": true
+  },
+  "defaultSize": {
+    "width": 280,
+    "height": 300
+  }
+}
