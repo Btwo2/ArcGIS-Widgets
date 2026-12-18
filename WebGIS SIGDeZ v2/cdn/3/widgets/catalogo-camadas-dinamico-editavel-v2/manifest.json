@@ -5,7 +5,7 @@
   "version": "1.17.0",
   "exbVersion": "1.17.0",
   "author": "btwo2",
-  "description": "Árvore hierárquica para adicionar e remover camadas do mapa + consultar tabela + download",
+  "description": "Árvore hierárquica para adicionar e remover camadas do mapa + consultar tabela + download + metadata + item info",
   "copyright": "",
   "license": "http://www.apache.org/licenses/LICENSE-2.0",
   "dependency": "jimu-arcgis",
